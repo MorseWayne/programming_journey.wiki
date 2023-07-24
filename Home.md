@@ -19,3 +19,7 @@ Opaque Pointer in C++: https://www.geeksforgeeks.org/opaque-pointer-in-cpp/
 - DeepL: https://www.deepl.com/zh/translator
 ### 其他工具
 - GIF录制：https://www.screentogif.com/
+
+## C++学习专区
+### 常见方法
+- Segment Fault问题定位：https://www.cnblogs.com/longjiang-uestc/p/10635135.html
