@@ -9,6 +9,7 @@ Personal Learning Conclusion
 - Rust语言: https://course.rs/about-book.html
 - Rust练习: https://exercism.org/dashboard
 - Rust库搜索: https://docs.rs/
+- Rust调试： https://github.com/vadimcn/codelldb/blob/v1.9.2/MANUAL.md
 
 ## 设计模式
 Opaque Pointer in C++: https://www.geeksforgeeks.org/opaque-pointer-in-cpp/
