@@ -7,8 +7,8 @@ Personal Learning Conclusion
 
 ## 编程语言学习
 - Rust语言: 
- - https://course.rs/about-book.html
- - https://nomicon.purewhite.io/intro.html
+  - https://course.rs/about-book.html
+  - https://nomicon.purewhite.io/intro.html
 - Rust练习: https://exercism.org/dashboard
 - Rust库搜索: https://docs.rs/
 - Rust调试： https://github.com/vadimcn/codelldb/blob/v1.9.2/MANUAL.md
