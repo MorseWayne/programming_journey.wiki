@@ -13,7 +13,7 @@ Personal Learning Conclusion
 - Rust库搜索: https://docs.rs/
 - Rust调试： https://github.com/vadimcn/codelldb/blob/v1.9.2/MANUAL.md
 - FFI系列:
- - build.rs配置：https://learnku.com/docs/cargo-book/2018/build-scripts/4777
+  - build.rs配置：https://learnku.com/docs/cargo-book/2018/build-scripts/4777
 
 ## 设计模式
 Opaque Pointer in C++: https://www.geeksforgeeks.org/opaque-pointer-in-cpp/
