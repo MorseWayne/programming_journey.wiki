@@ -9,6 +9,7 @@ Personal Learning Conclusion
 - Rust语言: 
   - https://course.rs/about-book.html
   - https://nomicon.purewhite.io/intro.html
+  - Rust Primer: https://rustcc.gitbooks.io/rustprimer/content/
 - Rust练习: https://exercism.org/dashboard
 - Rust库搜索: https://docs.rs/
 - Rust调试： https://github.com/vadimcn/codelldb/blob/v1.9.2/MANUAL.md
