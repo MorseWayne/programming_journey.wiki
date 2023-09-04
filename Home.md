@@ -35,3 +35,6 @@ Opaque Pointer in C++: https://www.geeksforgeeks.org/opaque-pointer-in-cpp/
 ### 常见方法
 - Segment Fault问题定位：https://www.cnblogs.com/longjiang-uestc/p/10635135.html
 - 智能指针循环引用: https://www.cnlzhnn.com/%E6%B5%85%E8%B0%88shared_ptr%E5%BE%AA%E7%8E%AF%E5%BC%95%E7%94%A8%E9%97%AE%E9%A2%98/
+
+## Github
+- 认证配置：https://blog.csdn.net/chengwenyang/article/details/120060010
