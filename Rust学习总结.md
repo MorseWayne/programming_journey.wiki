@@ -9,3 +9,4 @@
 ## 数据存储
 ### [bytes](https://docs.rs/bytes/latest/bytes/)
 1. **简要介绍**：字节流操作的抽象, Bytes是一个用于存储和操作连续内存切片的高效容器。它主要用于网络编程，但也可能在其他地方有应用. Bytes值通过允许多个Bytes对象指向同一块底层内存，从而促进了零拷贝网络编程;
+2. 关键类型: `BytesMut`, `BytesWriter`
