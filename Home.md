@@ -39,3 +39,6 @@ Opaque Pointer in C++: https://www.geeksforgeeks.org/opaque-pointer-in-cpp/
 
 ## Github
 - 认证配置：https://blog.csdn.net/chengwenyang/article/details/120060010
+
+## 常见问题
+rust-analyzer, glibc version不兼容: https://github.com/rust-lang/rust-analyzer/issues/11808
